@@ -38,3 +38,11 @@ A cross-platform **React Native (Expo)** healthcare application and Progressive 
 
 Open on iPhone Safari (tap **Share → Add to Home Screen** to install) or any browser:  
 **[https://cityclinic-project.web.app](https://cityclinic-project.web.app)**
+
+---
+
+## 📱 Android Mobile App (APK Download)
+
+Download and install the standalone Android `.apk` directly on any Android device:  
+**[Download CityCare Hospital v1.0.0 (.apk)](https://github.com/johnanthony1030/Citycare-Hospital/releases/download/v1.0.0/CityCare-Hospital-v1.0.0.apk)**
+
