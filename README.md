@@ -17,6 +17,25 @@ A cross-platform **React Native (Expo)** healthcare application and Progressive 
 
 ---
 
+## 📸 App Preview (iOS, Android & Desktop Web)
+
+### 📱 Mobile Experience (iOS & Android)
+| iOS Home Dashboard | Android Specialist Directory |
+| :---: | :---: |
+| <img src="screenshots/home.png" width="230" alt="iOS Home Dashboard" /> | <img src="screenshots/android-doctors.png" width="230" alt="Android Doctors Directory" /> |
+
+| Digital Patient ID & Dark Mode | Reception Staff Admin Desk |
+| :---: | :---: |
+| <img src="screenshots/profile.png" width="230" alt="Patient Profile" /> | <img src="screenshots/admin.png" width="230" alt="Reception Admin Desk" /> |
+
+### 💻 Desktop Web Portal
+<p align="center">
+  <img src="screenshots/desktop-web.png" width="720" alt="Desktop Web Portal" />
+</p>
+
+
+---
+
 ## 🛠️ Tech Stack
 
 - **Framework:** React Native & Expo SDK
